@@ -21,7 +21,7 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.apache.poi</groupId>
   <artifactId>poi-ooxml-lite</artifactId>
-  <version>5.4.0</version>
+  <version>5.4.1</version>
   <name>Apache POI</name>
   <description>Apache POI - Java API To Access Microsoft Format Files</description>
   <url>https://poi.apache.org/</url>
